@@ -10,11 +10,11 @@ const https = require('https');
 const fs = require('fs');
 const path = require('path');
 
-const PROFILE_URL = 'https://www.checkatrade.com/trades/rodrigo1096388';
+const PROFILE_URL = 'https://www.checkatrade.com/trades/rodrigopaintingdecoratingltd';
 const OUTPUT_FILE = path.join(__dirname, '..', 'checkatrade-data.json');
 
 // Fallback values used if the fetch fails
-const FALLBACK = { score: '9.77', reviews: '90' };
+const FALLBACK = { score: '9.73', reviews: '95' };
 
 function fetchPage(url) {
   return new Promise((resolve, reject) => {
